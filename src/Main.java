@@ -21,7 +21,7 @@ byte getMaxSpeed(){
 byte getCurrentSeed(){
     return 70;
 }
-//Ex4 variables
+//Ex4 variabless
 byte[] getKindergardenAgeRange(){
     return new byte[]{2,6};
 }
